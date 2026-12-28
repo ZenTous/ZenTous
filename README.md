@@ -119,15 +119,6 @@ Zhang Y, **Yao R**, Tang Y, Wang Q, Duan Y, Xie H, Li Z, Qian Z, Geng D, Gu Y.
 
 ---
 
-## 📊 GitHub Overview
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ZenTous&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZenTous&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## 🌱 What's Next?
 
 I am interested in developing reproducible biomedical research workflows and exploring how AI can support scientific discovery.
