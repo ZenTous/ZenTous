@@ -33,23 +33,7 @@ My research and technical interests include:
 
 My research interests span genetic causal inference and the molecular mechanisms underlying musculoskeletal diseases.
 
-### 1. Rheumatoid Arthritis & Cardiovascular Diseases
-
-**基于孟德尔随机化分析类风湿性关节炎与多种心血管疾病亚型的因果关系**
-
-Wang H, **Yao R**, Xia K, Chen Y, Zhu P, Zhang J, Jin J, Cui J.
-
-*医学信息*, 2026, 39(23): 1–6.
-
-[![DOI](https://img.shields.io/badge/DOI-10.3969%2Fj.issn.1006--1959.2026.23.001-blue?style=flat-square)](https://doi.org/10.3969/j.issn.1006-1959.2026.23.001)
-
-**Research topics**
-- Bidirectional two-sample Mendelian randomization
-- Rheumatoid arthritis and cardiovascular disease subtypes
-- Genetic causal inference
-- Instrumental variable analysis and sensitivity analyses
-
-### 2. Mechanical Stress, Integrin Signaling & Osteoarthritis
+### 1. Mechanical Stress, Integrin Signaling & Osteoarthritis
 
 **The nexus of mechanical stress, integrin signaling, and endocytosis in osteoarthritis**
 
@@ -65,6 +49,22 @@ Zhang Y, **Yao R**, Tang Y, Wang Q, Duan Y, Xie H, Li Z, Qian Z, Geng D, Gu Y.
 - Integrin endocytosis and intracellular trafficking
 - Molecular mechanisms of osteoarthritis
 
+### 2. Rheumatoid Arthritis & Cardiovascular Diseases
+
+**基于孟德尔随机化分析类风湿性关节炎与多种心血管疾病亚型的因果关系**
+
+Wang H, **Yao R**, Xia K, Chen Y, Zhu P, Zhang J, Jin J, Cui J.
+
+*医学信息*, 2026, 39(23): 1–6.
+
+[![DOI](https://img.shields.io/badge/DOI-10.3969%2Fj.issn.1006--1959.2026.23.001-blue?style=flat-square)](https://doi.org/10.3969/j.issn.1006-1959.2026.23.001)
+
+**Research topics**
+- Bidirectional two-sample Mendelian randomization
+- Rheumatoid arthritis and cardiovascular disease subtypes
+- Genetic causal inference
+- Instrumental variable analysis and sensitivity analyses
+
 ---
 
 ## 🔬 Research Interests
@@ -74,7 +74,6 @@ Zhang Y, **Yao R**, Tang Y, Wang Q, Duan Y, Xie H, Li Z, Qian Z, Geng D, Gu Y.
 | Computational Medicine | Biomedical data analysis, clinical research |
 | Genetic Epidemiology | Mendelian randomization, causal inference |
 | Bioinformatics | Gene expression and omics data analysis |
-| Molecular Mechanisms | Integrin signaling, endocytosis, osteoarthritis |
 | Medical AI | AI-assisted biomedical research, intelligent agents |
 | Data Science | Statistical modeling and computational analysis |
 
