@@ -112,6 +112,13 @@ Zhang Y, **Yao R**, Tang Y, Wang Q, Duan Y, Xie H, Li Z, Qian Z, Geng D, Gu Y.
 
 ---
 
+## 📬 Contact & Academic Profiles
+
+- **Academic Email:** [yyyaorf@163.com](mailto:yyyaorf@163.com)
+- **ORCID:** [0009-0009-7517-5458](https://orcid.org/0009-0009-7517-5458)
+
+---
+
 ## 📊 GitHub Overview
 
 <p align="center">
